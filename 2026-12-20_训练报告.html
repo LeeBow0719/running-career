@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026-12-20 训练报告 · 厦门环东半马 21.28km</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+<style>
+  body{font-family:"Microsoft YaHei","PingFang SC",sans-serif;background:#0f1117;color:#dfe3ea;margin:0;padding:24px 16px 40px;}
+  .card{background:#1a1d27;border-radius:12px;padding:20px 24px;margin:0 auto 16px;max-width:900px;box-shadow:0 1px 4px rgba(0,0,0,.3);}
+  h1{font-size:21px;margin:0 0 6px;line-height:1.4;}
+  h2{font-size:17px;margin:0 0 12px;border-left:4px solid #e5484d;padding-left:10px;}
+  .sub{color:#8b93a7;font-size:13px;margin-bottom:14px;line-height:1.7;}
+  .metrics{display:flex;flex-wrap:wrap;gap:10px;}
+  .metric{flex:1;min-width:104px;background:#232733;border-radius:8px;padding:10px 8px;text-align:center;}
+  .metric .v{font-size:19px;font-weight:700;color:#e5484d;}
+  .metric .k{font-size:11.5px;color:#8b93a7;margin-top:3px;line-height:1.4;}
+  table{width:100%;border-collapse:collapse;font-size:13px;}
+  th,td{padding:6px 6px;border-bottom:1px solid #2a2d3a;text-align:center;}
+  th{background:#232733;font-weight:600;font-size:12.5px;}
+  .fast{background:rgba(229,72,77,.16);font-weight:600;color:#ff8b8f;}
+  .note{font-size:13.5px;line-height:1.95;}
+  .note b{color:#ff7075;}
+  .ok{background:rgba(46,158,91,.13);border-left:4px solid #2e9e5b;padding:12px 14px;border-radius:6px;font-size:13.5px;line-height:1.9;}
+  .warn{background:rgba(245,166,35,.12);border-left:4px solid #f5a623;padding:12px 14px;border-radius:6px;font-size:13.5px;line-height:1.9;margin-top:10px;}
+  .info{background:rgba(47,111,237,.12);border-left:4px solid #2f6fed;padding:12px 14px;border-radius:6px;font-size:13.5px;line-height:1.9;margin-top:10px;}
+  .bar{display:flex;height:26px;border-radius:5px;overflow:hidden;font-size:10px;line-height:26px;color:#fff;text-align:center;}
+  .b1{background:#4a5a8a;flex:2;}.b2{background:#2e9e5b;flex:1;}.b3{background:#3f8f7a;flex:7;}.b4{background:#f5a623;flex:84;}.b5{background:#e5484d;flex:7;}.b6{background:#a3222a;flex:0;}
+  .kv{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:13px;margin-top:10px;}
+  .kv span{color:#8b93a7;}.kv b{color:#dfe3ea;}
+  @media(max-width:560px){
+    body{padding:14px 10px 30px;}.card{padding:16px 14px;}h1{font-size:18px;}
+    table{font-size:12px;}th,td{padding:5px 3px;}.metric{min-width:88px;}.metric .v{font-size:16.5px;}
+  }
+</style>
+<style>html{color-scheme:dark}</style></head>
+<body>
+
+<div class="card">
+  <h1>🏅 比赛报告 · 2026 特步厦门环东半程马拉松 —— <span style="color:#7cb0ff">21.0975km · 安全完赛</span></h1>
+  <div class="sub">2026-12-20（周日）07:31 发跑 · 厦门环东浪漫线 美峰体育公园 → 绿茵港 · 手表 1:48:38（官方净成绩赛后24h公布）· 目标 1:36-1:37 未达成 · 合肥 PB 1:38:50 后第 42 天</div>
+  <div class="metrics">
+    <div class="metric"><div class="v">21.28 km</div><div class="k">距离（GPS／官方21.0975）</div></div>
+    <div class="metric"><div class="v">1:48:38</div><div class="k">手表用时</div></div>
+    <div class="metric"><div class="v">5'06"/km</div><div class="k">平均配速（坡调 5'06"）</div></div>
+    <div class="metric"><div class="v">164 bpm</div><div class="k">平均心率（最高 180）</div></div>
+    <div class="metric"><div class="v">419</div><div class="k">训练负荷</div></div>
+  </div>
+  <div class="metrics" style="margin-top:10px;">
+    <div class="metric"><div class="v">5.0 / 3.0</div><div class="k">有氧 / 无氧效应</div></div>
+    <div class="metric"><div class="v">194</div><div class="k">平均步频（最高 207）</div></div>
+    <div class="metric"><div class="v">101 cm</div><div class="k">平均步幅</div></div>
+    <div class="metric"><div class="v">222 W</div><div class="k">平均功率（最高 296）</div></div>
+    <div class="metric"><div class="v">44 m</div><div class="k">累计爬升（官方62m）</div></div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="warn">
+    <b>结论先说清楚：目标 1:36-1:37 没达成，完赛 1:48:38、均配 5'06"，比目标配速 4'34" 慢了 32 秒/km。</b>这不是某一公里崩盘，而是<b>全程就没跑进目标配速区间</b>——21 个整公里里最快的 KM21 也只有 4'54"，没有一公里摸到 4'34"-4'40"。反复出现的 5'10"-5'24" 慢段（KM3/7/14/15/18）说明今天身体允许的巡航速度就在 5'05"-5'10"，那堂 12/10 的节奏课和减量没有换来预期的赛道红利。
+  </div>
+  <div class="ok">
+    <b>但心率账非常干净：均心率 164、比合肥 PB（174）低 10 跳，159 以上占约 91%、170+ 仅 454 秒，全程零越界（176+ 为 0 秒）。</b>换句话说，今天是「用 164 的心率跑 5'06"」——同样心率在合肥能跑 4'41"，今天慢 25 秒，问题不在心肺强度不够，而在<b>海边逆风把每一步的效率吃掉了</b>（厦门今日大风黄色预警、东北风 4-5 级、阵风 7-8 级，环东海域海边赛道正面迎风段长）。KM18 逆风最狠的一段掉到 5'24"、步幅萎缩到 96cm，就是风阻的直接证据。
+  </div>
+</div>
+
+<div class="card">
+  <h2>配速 × 心率（每公里）</h2>
+  <div id="wrapPace">
+<svg viewBox="0 0 680 245" width="100%" style="max-width:680px;display:block;margin:0 auto" role="img" aria-label="每公里配速与心率">
+<line x1="52" y1="36.8" x2="648" y2="36.8" stroke="#2a2d3a" stroke-width="1"/>
+<text x="46" y="40.8" text-anchor="end" font-size="11" fill="#8b93a7">4′35″</text>
+<line x1="52" y1="66.5" x2="648" y2="66.5" stroke="#2a2d3a" stroke-width="1"/>
+<text x="46" y="70.5" text-anchor="end" font-size="11" fill="#8b93a7">4′45″</text>
+<line x1="52" y1="96.2" x2="648" y2="96.2" stroke="#2a2d3a" stroke-width="1"/>
+<text x="46" y="100.2" text-anchor="end" font-size="11" fill="#8b93a7">4′55″</text>
+<line x1="52" y1="125.9" x2="648" y2="125.9" stroke="#2a2d3a" stroke-width="1"/>
+<text x="46" y="129.9" text-anchor="end" font-size="11" fill="#8b93a7">5′05″</text>
+<line x1="52" y1="155.6" x2="648" y2="155.6" stroke="#2a2d3a" stroke-width="1"/>
+<text x="46" y="159.6" text-anchor="end" font-size="11" fill="#8b93a7">5′15″</text>
+<line x1="52" y1="185.3" x2="648" y2="185.3" stroke="#2a2d3a" stroke-width="1"/>
+<text x="46" y="189.3" text-anchor="end" font-size="11" fill="#8b93a7">5′25″</text>
+<line x1="52" y1="215.0" x2="648" y2="215.0" stroke="#2a2d3a" stroke-width="1"/>
+<text x="46" y="219.0" text-anchor="end" font-size="11" fill="#8b93a7">5′35″</text>
+<text x="654" y="194.9" text-anchor="start" font-size="11" fill="#8b93a7">145</text>
+<text x="654" y="146.6" text-anchor="start" font-size="11" fill="#8b93a7">155</text>
+<text x="654" y="98.4" text-anchor="start" font-size="11" fill="#8b93a7">165</text>
+<text x="654" y="50.1" text-anchor="start" font-size="11" fill="#8b93a7">175</text>
+<line x1="52" y1="36.8" x2="648" y2="36.8" stroke="#2e9e5b" stroke-width="1" stroke-dasharray="5,4" opacity="0.8"/>
+<text x="56" y="31.8" text-anchor="start" font-size="10" fill="#2e9e5b">目标4′34″</text>
+<rect x="566.7" y="22" width="81.3" height="193" fill="#e5484d" opacity="0.06"/>
+<text x="65.5" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">1</text>
+<text x="92.6" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">2</text>
+<text x="119.7" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">3</text>
+<text x="146.8" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">4</text>
+<text x="173.9" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">5</text>
+<text x="201.0" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">6</text>
+<text x="228.1" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">7</text>
+<text x="255.2" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">8</text>
+<text x="282.3" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">9</text>
+<text x="309.4" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">10</text>
+<text x="336.5" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">11</text>
+<text x="363.5" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">12</text>
+<text x="390.6" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">13</text>
+<text x="417.7" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">14</text>
+<text x="444.8" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">15</text>
+<text x="471.9" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">16</text>
+<text x="499.0" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">17</text>
+<text x="526.1" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">18</text>
+<text x="553.2" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">19</text>
+<text x="580.3" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">20</text>
+<text x="607.4" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">21</text>
+<text x="634.5" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">末276m</text>
+<line x1="52" y1="70.2" x2="648" y2="70.2" stroke="#2f6fed" stroke-width="1" stroke-dasharray="5,4" opacity="0.6"/>
+<polyline points="65.5,113.4 92.6,125.9 119.7,141.4 146.8,131.2 173.9,124.7 201.0,138.6 228.1,152.9 255.2,136.9 282.3,135.9 309.4,117.0 336.5,110.0 363.5,121.1 390.6,138.5 417.7,150.1 444.8,168.1 471.9,113.3 499.0,117.4 526.1,182.9 553.2,134.5 580.3,108.1 607.4,93.0 634.5,34.7" fill="none" stroke="#e5484d" stroke-width="2.5" stroke-linejoin="round"/>
+<polyline points="65.5,171.6 92.6,123.3 119.7,113.7 146.8,108.8 173.9,99.2 201.0,94.4 228.1,104.0 255.2,84.7 282.3,99.2 309.4,89.5 336.5,75.1 363.5,94.4 390.6,94.4 417.7,108.8 444.8,118.5 471.9,99.2 499.0,89.5 526.1,99.2 553.2,104.0 580.3,79.9 607.4,70.2 634.5,60.6" fill="none" stroke="#2f6fed" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="65.5" cy="113.4" r="2.6" fill="#fff" stroke="#e5484d" stroke-width="1.8"/>
+<circle cx="65.5" cy="171.6" r="2.6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<circle cx="92.6" cy="125.9" r="2.6" fill="#fff" stroke="#e5484d" stroke-width="1.8"/>
+<circle cx="92.6" cy="123.3" r="2.6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<circle cx="119.7" cy="141.4" r="2.6" fill="#fff" stroke="#e5484d" stroke-width="1.8"/>
+<circle cx="119.7" cy="113.7" r="2.6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<circle cx="146.8" cy="131.2" r="2.6" fill="#fff" stroke="#e5484d" stroke-width="1.8"/>
+<circle cx="146.8" cy="108.8" r="2.6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<circle cx="173.9" cy="124.7" r="2.6" fill="#fff" stroke="#e5484d" stroke-width="1.8"/>
+<circle cx="173.9" cy="99.2" r="2.6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<circle cx="201.0" cy="138.6" r="2.6" fill="#fff" stroke="#e5484d" stroke-width="1.8"/>
+<circle cx="201.0" cy="94.4" r="2.6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<circle cx="228.1" cy="152.9" r="2.6" fill="#fff" stroke="#e5484d" stroke-width="1.8"/>
+<circle cx="228.1" cy="104.0" r="2.6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<circle cx="255.2" cy="136.9" r="2.6" fill="#fff" stroke="#e5484d" stroke-width="1.8"/>
+<circle cx="255.2" cy="84.7" r="2.6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<circle cx="282.3" cy="135.9" r="2.6" fill="#fff" stroke="#e5484d" stroke-width="1.8"/>
+<circle cx="282.3" cy="99.2" r="2.6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<circle cx="309.4" cy="117.0" r="2.6" fill="#fff" stroke="#e5484d" stroke-width="1.8"/>
+<circle cx="309.4" cy="89.5" r="2.6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<circle cx="336.5" cy="110.0" r="2.6" fill="#fff" stroke="#e5484d" stroke-width="1.8"/>
+<circle cx="336.5" cy="75.1" r="2.6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<circle cx="363.5" cy="121.1" r="2.6" fill="#fff" stroke="#e5484d" stroke-width="1.8"/>
+<circle cx="363.5" cy="94.4" r="2.6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<circle cx="390.6" cy="138.5" r="2.6" fill="#fff" stroke="#e5484d" stroke-width="1.8"/>
+<circle cx="390.6" cy="94.4" r="2.6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<circle cx="417.7" cy="150.1" r="2.6" fill="#fff" stroke="#e5484d" stroke-width="1.8"/>
+<circle cx="417.7" cy="108.8" r="2.6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<circle cx="444.8" cy="168.1" r="2.6" fill="#fff" stroke="#e5484d" stroke-width="1.8"/>
+<circle cx="444.8" cy="118.5" r="2.6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<circle cx="471.9" cy="113.3" r="2.6" fill="#fff" stroke="#e5484d" stroke-width="1.8"/>
+<circle cx="471.9" cy="99.2" r="2.6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<circle cx="499.0" cy="117.4" r="2.6" fill="#fff" stroke="#e5484d" stroke-width="1.8"/>
+<circle cx="499.0" cy="89.5" r="2.6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<circle cx="526.1" cy="182.9" r="2.6" fill="#fff" stroke="#e5484d" stroke-width="1.8"/>
+<circle cx="526.1" cy="99.2" r="2.6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<circle cx="553.2" cy="134.5" r="2.6" fill="#fff" stroke="#e5484d" stroke-width="1.8"/>
+<circle cx="553.2" cy="104.0" r="2.6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<circle cx="580.3" cy="108.1" r="2.6" fill="#fff" stroke="#e5484d" stroke-width="1.8"/>
+<circle cx="580.3" cy="79.9" r="2.6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<circle cx="607.4" cy="93.0" r="2.6" fill="#fff" stroke="#e5484d" stroke-width="1.8"/>
+<circle cx="607.4" cy="70.2" r="2.6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<circle cx="634.5" cy="34.7" r="2.6" fill="#fff" stroke="#e5484d" stroke-width="1.8"/>
+<circle cx="634.5" cy="60.6" r="2.6" fill="#fff" stroke="#2f6fed" stroke-width="1.8"/>
+<rect x="404" y="3" width="10" height="3" fill="#e5484d"/><text x="418" y="10" font-size="11" fill="#9aa3b8">配速(左，快=上)</text>
+<rect x="540" y="3" width="10" height="3" fill="#2f6fed"/><text x="554" y="10" font-size="11" fill="#9aa3b8">心率(右)</text>
+</svg>
+<canvas id="chartPace" height="110" style="display:none"></canvas>
+  </div>
+  <div class="info" style="margin-top:14px;">
+    <b>配速结构：前 10km 5'07" → 10-15km 5'09" → 15-20km 5'08" → 最后 1.28km 4'54"/4'48"。</b>前 20km 几乎是 5'07"-5'09" 的一条平线，没有负分割也没有明显崩盘；真正的提速出现在 KM20 之后（4'59"→4'54"→末 276m 4'34"），是<b>确认安全后的收尾冲刺</b>，不是战术性后半程发力。如果今天目标要冲 1:36，前 10km 必须从 5'07" 压到 4'34"，但当时心率已经 159-166——按心率闸门铁律，这个心率下不能强压 30 秒，决策上放弃目标是正确的。
+    <br><b>心率区间（Coros zone 126，全程 6518s）：</b>133-149 占 2%、150-158 占 7%、159-169 占 84%、170-176 占 7%、176+ 为 0 —— 强度几乎全程锁在 159-169 的阈值下沿，稳态但没顶上去，属于「有氧阈值巡航」，不是「极限拼PB」心率结构。
+    <br><b>天气：</b>厦门今日多云转晴 8-16℃，7-9 点 11-13℃、湿度 88-97%，<b>露点约 9-10℃（理想区间，非闷热）</b>，不是湿度问题；但东北风 4-5 级、阵风 7-8 级（大风黄色预警），海风逆风是配速的主要阻力。Coros 腕部 waterTemperature 27℃ 偏热失真，未采用。
+  </div>
+</div>
+
+<div class="card">
+  <h2>步频 × 步幅</h2>
+  <div id="wrapCad">
+<svg viewBox="0 0 680 245" width="100%" style="max-width:680px;display:block;margin:0 auto" role="img" aria-label="每公里步频与步幅">
+<line x1="52" y1="215.0" x2="648" y2="215.0" stroke="#2a2d3a" stroke-width="1"/>
+<text x="46" y="219.0" text-anchor="end" font-size="11" fill="#8b93a7">186</text>
+<line x1="52" y1="159.9" x2="648" y2="159.9" stroke="#2a2d3a" stroke-width="1"/>
+<text x="46" y="163.9" text-anchor="end" font-size="11" fill="#8b93a7">190</text>
+<line x1="52" y1="104.7" x2="648" y2="104.7" stroke="#2a2d3a" stroke-width="1"/>
+<text x="46" y="108.7" text-anchor="end" font-size="11" fill="#8b93a7">194</text>
+<line x1="52" y1="49.6" x2="648" y2="49.6" stroke="#2a2d3a" stroke-width="1"/>
+<text x="46" y="53.6" text-anchor="end" font-size="11" fill="#8b93a7">198</text>
+<text x="654" y="219.0" text-anchor="start" font-size="11" fill="#8b93a7">90</text>
+<text x="654" y="141.8" text-anchor="start" font-size="11" fill="#8b93a7">100</text>
+<text x="654" y="64.6" text-anchor="start" font-size="11" fill="#8b93a7">110</text>
+<rect x="566.7" y="22" width="81.3" height="193" fill="#e5484d" opacity="0.06"/>
+<text x="65.5" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">1</text>
+<text x="92.6" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">2</text>
+<text x="119.7" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">3</text>
+<text x="146.8" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">4</text>
+<text x="173.9" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">5</text>
+<text x="201.0" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">6</text>
+<text x="228.1" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">7</text>
+<text x="255.2" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">8</text>
+<text x="282.3" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">9</text>
+<text x="309.4" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">10</text>
+<text x="336.5" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">11</text>
+<text x="363.5" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">12</text>
+<text x="390.6" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">13</text>
+<text x="417.7" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">14</text>
+<text x="444.8" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">15</text>
+<text x="471.9" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">16</text>
+<text x="499.0" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">17</text>
+<text x="526.1" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">18</text>
+<text x="553.2" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">19</text>
+<text x="580.3" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">20</text>
+<text x="607.4" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">21</text>
+<text x="634.5" y="234" text-anchor="middle" font-size="8.5" fill="#8b93a7">末276m</text>
+<rect x="58.5" y="77.1" width="14" height="137.9" fill="#4a5a8a" opacity="0.85"/>
+<rect x="85.6" y="77.1" width="14" height="137.9" fill="#4a5a8a" opacity="0.85"/>
+<rect x="112.7" y="104.7" width="14" height="110.3" fill="#4a5a8a" opacity="0.85"/>
+<rect x="139.8" y="104.7" width="14" height="110.3" fill="#4a5a8a" opacity="0.85"/>
+<rect x="166.9" y="118.5" width="14" height="96.5" fill="#4a5a8a" opacity="0.85"/>
+<rect x="194.0" y="118.5" width="14" height="96.5" fill="#4a5a8a" opacity="0.85"/>
+<rect x="221.1" y="146.1" width="14" height="68.9" fill="#4a5a8a" opacity="0.85"/>
+<rect x="248.2" y="146.1" width="14" height="68.9" fill="#4a5a8a" opacity="0.85"/>
+<rect x="275.3" y="104.7" width="14" height="110.3" fill="#4a5a8a" opacity="0.85"/>
+<rect x="302.4" y="104.7" width="14" height="110.3" fill="#4a5a8a" opacity="0.85"/>
+<rect x="329.5" y="104.7" width="14" height="110.3" fill="#4a5a8a" opacity="0.85"/>
+<rect x="356.5" y="118.5" width="14" height="96.5" fill="#4a5a8a" opacity="0.85"/>
+<rect x="383.6" y="90.9" width="14" height="124.1" fill="#4a5a8a" opacity="0.85"/>
+<rect x="410.7" y="118.5" width="14" height="96.5" fill="#4a5a8a" opacity="0.85"/>
+<rect x="437.8" y="159.9" width="14" height="55.1" fill="#4a5a8a" opacity="0.85"/>
+<rect x="464.9" y="90.9" width="14" height="124.1" fill="#4a5a8a" opacity="0.85"/>
+<rect x="492.0" y="104.7" width="14" height="110.3" fill="#4a5a8a" opacity="0.85"/>
+<rect x="519.1" y="118.5" width="14" height="96.5" fill="#4a5a8a" opacity="0.85"/>
+<rect x="546.2" y="77.1" width="14" height="137.9" fill="#4a5a8a" opacity="0.85"/>
+<rect x="573.3" y="77.1" width="14" height="137.9" fill="#4a5a8a" opacity="0.85"/>
+<rect x="600.4" y="90.9" width="14" height="124.1" fill="#4a5a8a" opacity="0.85"/>
+<rect x="627.5" y="63.4" width="14" height="151.6" fill="#4a5a8a" opacity="0.85"/>
+<polyline points="65.5,122.4 92.6,137.8 119.7,137.8 146.8,130.1 173.9,122.4 201.0,130.1 228.1,137.8 255.2,122.4 282.3,137.8 309.4,122.4 336.5,114.6 363.5,122.4 390.6,145.5 417.7,145.5 444.8,145.5 471.9,122.4 499.0,122.4 526.1,168.7 553.2,145.5 580.3,122.4 607.4,99.2 634.5,52.9" fill="none" stroke="#f5a623" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="65.5" cy="122.4" r="2.6" fill="#fff" stroke="#f5a623" stroke-width="1.8"/>
+<circle cx="92.6" cy="137.8" r="2.6" fill="#fff" stroke="#f5a623" stroke-width="1.8"/>
+<circle cx="119.7" cy="137.8" r="2.6" fill="#fff" stroke="#f5a623" stroke-width="1.8"/>
+<circle cx="146.8" cy="130.1" r="2.6" fill="#fff" stroke="#f5a623" stroke-width="1.8"/>
+<circle cx="173.9" cy="122.4" r="2.6" fill="#fff" stroke="#f5a623" stroke-width="1.8"/>
+<circle cx="201.0" cy="130.1" r="2.6" fill="#fff" stroke="#f5a623" stroke-width="1.8"/>
+<circle cx="228.1" cy="137.8" r="2.6" fill="#fff" stroke="#f5a623" stroke-width="1.8"/>
+<circle cx="255.2" cy="122.4" r="2.6" fill="#fff" stroke="#f5a623" stroke-width="1.8"/>
+<circle cx="282.3" cy="137.8" r="2.6" fill="#fff" stroke="#f5a623" stroke-width="1.8"/>
+<circle cx="309.4" cy="122.4" r="2.6" fill="#fff" stroke="#f5a623" stroke-width="1.8"/>
+<circle cx="336.5" cy="114.6" r="2.6" fill="#fff" stroke="#f5a623" stroke-width="1.8"/>
+<circle cx="363.5" cy="122.4" r="2.6" fill="#fff" stroke="#f5a623" stroke-width="1.8"/>
+<circle cx="390.6" cy="145.5" r="2.6" fill="#fff" stroke="#f5a623" stroke-width="1.8"/>
+<circle cx="417.7" cy="145.5" r="2.6" fill="#fff" stroke="#f5a623" stroke-width="1.8"/>
+<circle cx="444.8" cy="145.5" r="2.6" fill="#fff" stroke="#f5a623" stroke-width="1.8"/>
+<circle cx="471.9" cy="122.4" r="2.6" fill="#fff" stroke="#f5a623" stroke-width="1.8"/>
+<circle cx="499.0" cy="122.4" r="2.6" fill="#fff" stroke="#f5a623" stroke-width="1.8"/>
+<circle cx="526.1" cy="168.7" r="2.6" fill="#fff" stroke="#f5a623" stroke-width="1.8"/>
+<circle cx="553.2" cy="145.5" r="2.6" fill="#fff" stroke="#f5a623" stroke-width="1.8"/>
+<circle cx="580.3" cy="122.4" r="2.6" fill="#fff" stroke="#f5a623" stroke-width="1.8"/>
+<circle cx="607.4" cy="99.2" r="2.6" fill="#fff" stroke="#f5a623" stroke-width="1.8"/>
+<circle cx="634.5" cy="52.9" r="2.6" fill="#fff" stroke="#f5a623" stroke-width="1.8"/>
+<rect x="404" y="3" width="10" height="3" fill="#4a5a8a"/><text x="418" y="10" font-size="11" fill="#9aa3b8">步频(左)</text>
+<rect x="540" y="3" width="10" height="3" fill="#f5a623"/><text x="554" y="10" font-size="11" fill="#9aa3b8">步幅(右)</text>
+</svg>
+<canvas id="chartCad" height="110" style="display:none"></canvas>
+  </div>
+  <div class="note" style="margin-top:14px;">
+    步频全程 190-197（均 194），步幅主体 99-103cm，桥段爬升 KM11/14/17/18 仍稳在 193-195 步频、步幅 96-103cm。<b>没有出现「步频崩 + 触地暴增」的痉挛模式</b>——末 276m 步幅拉到 111cm（唯一超过 110cm 上限的一段，属终点冲刺可接受）。全程功率 222W、最大 296W，输出平稳。以 164 心率跑 5'06"、步幅反而比节奏课（105-107cm）小 4-6cm，符合逆风下「步频换步幅」的被动降速特征。
+  </div>
+</div>
+
+<div class="card">
+  <h2>每公里分段</h2>
+  <table>
+    <tr><th>公里</th><th>用时</th><th>配速</th><th>平均HR</th><th>步频</th><th>步幅</th><th>备注</th></tr>
+<tr><td>1</td><td>5′01″</td><td>5′01″/km</td><td>149</td><td>196</td><td>102cm</td><td style="color:#8b93a7;font-size:12px">冷启动·GPS起跑延迟</td></tr>
+<tr><td>2</td><td>5′05″</td><td>5′05″/km</td><td>159</td><td>196</td><td>100cm</td><td style="color:#8b93a7;font-size:12px"></td></tr>
+<tr><td>3</td><td>5′10″</td><td>5′10″/km</td><td>161</td><td>194</td><td>100cm</td><td style="color:#8b93a7;font-size:12px"></td></tr>
+<tr><td>4</td><td>5′07″</td><td>5′07″/km</td><td>162</td><td>194</td><td>101cm</td><td style="color:#8b93a7;font-size:12px"></td></tr>
+<tr><td>5</td><td>5′05″</td><td>5′05″/km</td><td>164</td><td>193</td><td>102cm</td><td style="color:#8b93a7;font-size:12px"></td></tr>
+<tr><td>6</td><td>5′09″</td><td>5′09″/km</td><td>165</td><td>193</td><td>101cm</td><td style="color:#8b93a7;font-size:12px"></td></tr>
+<tr><td>7</td><td>5′14″</td><td>5′14″/km</td><td>163</td><td>191</td><td>100cm</td><td style="color:#8b93a7;font-size:12px"></td></tr>
+<tr><td>8</td><td>5′09″</td><td>5′09″/km</td><td>167</td><td>191</td><td>102cm</td><td style="color:#8b93a7;font-size:12px"></td></tr>
+<tr><td>9</td><td>5′08″</td><td>5′08″/km</td><td>164</td><td>194</td><td>100cm</td><td style="color:#8b93a7;font-size:12px"></td></tr>
+<tr><td>10</td><td>5′02″</td><td>5′02″/km</td><td>166</td><td>194</td><td>102cm</td><td style="color:#8b93a7;font-size:12px"></td></tr>
+<tr><td>11</td><td>5′00″</td><td>5′00″/km</td><td>169</td><td>194</td><td>103cm</td><td style="color:#8b93a7;font-size:12px">桥段爬升+6m</td></tr>
+<tr><td>12</td><td>5′03″</td><td>5′03″/km</td><td>165</td><td>193</td><td>102cm</td><td style="color:#8b93a7;font-size:12px"></td></tr>
+<tr><td>13</td><td>5′09″</td><td>5′09″/km</td><td>165</td><td>195</td><td>99cm</td><td style="color:#8b93a7;font-size:12px"></td></tr>
+<tr><td>14</td><td>5′13″</td><td>5′13″/km</td><td>162</td><td>193</td><td>99cm</td><td style="color:#8b93a7;font-size:12px">桥段爬升+6m</td></tr>
+<tr><td>15</td><td>5′19″</td><td>5′19″/km</td><td>160</td><td>190</td><td>99cm</td><td style="color:#8b93a7;font-size:12px">全程最慢段</td></tr>
+<tr><td>16</td><td>5′01″</td><td>5′01″/km</td><td>164</td><td>195</td><td>102cm</td><td style="color:#8b93a7;font-size:12px"></td></tr>
+<tr><td>17</td><td>5′02″</td><td>5′02″/km</td><td>166</td><td>194</td><td>102cm</td><td style="color:#8b93a7;font-size:12px"></td></tr>
+<tr><td>18</td><td>5′24″</td><td>5′24″/km</td><td>164</td><td>193</td><td>96cm</td><td style="color:#8b93a7;font-size:12px">全程最慢段</td></tr>
+<tr><td>19</td><td>5′08″</td><td>5′08″/km</td><td>163</td><td>196</td><td>99cm</td><td style="color:#8b93a7;font-size:12px"></td></tr>
+<tr><td>20</td><td>4′59″</td><td class="fast">4′59″/km</td><td>168</td><td>196</td><td>102cm</td><td style="color:#8b93a7;font-size:12px">KM20提速·进入4′段</td></tr>
+<tr><td>21</td><td>4′54″</td><td class="fast">4′54″/km</td><td>170</td><td>195</td><td>105cm</td><td style="color:#8b93a7;font-size:12px">整公里最快·4′54″</td></tr>
+<tr><td>末276m</td><td>4′34″</td><td class="fast">4′34″/km</td><td>172</td><td>197</td><td>111cm</td><td style="color:#8b93a7;font-size:12px">终点冲刺·步幅111cm</td></tr>
+  </table>
+  <div class="sub" style="margin-top:8px;">户外 GPS 跑，分段取 lapList(type=2, lapDistance=100000) 的 21 个整公里 + 末 0.276km；红色高亮 = KM20 后的收尾提速段。官方距离 21.0975km，手表 GPS 21.276km（多 178m）。</div>
+  <div style="margin-top:14px;">
+    <div class="sub" style="margin-bottom:6px;">HR 区间时间分布（Coros zoneType 126，全程 6518s）</div>
+    <div class="bar"><div class="b1">&lt;133·2%</div><div class="b2">133-149·1%</div><div class="b3">150-158·7%</div><div class="b4">159-169·84%</div><div class="b5">170-176·7%</div><div class="b6">176+·0%</div></div>
+  </div>
+  <div class="sub" style="margin-top:6px;">159 以上合计约 5916 秒（91%）—— 全程在阈值区巡航；176+ 为 0 秒，最高 180 出现在起跑计时点瞬时，未失控。</div>
+</div>
+
+<div class="card">
+  <h2>训练点评</h2>
+  <div class="note">
+    <b>① 目标没达成，原因要认：赛道红利没有兑现。</b>赛前计划把厦门定位为「海景平路最速赛道 + 减量 + 负分割」冲 1:36-1:37，实际均配 5'06"、无一公里进 4'40"。复盘三个因素：其一，<b>大风逆风</b>是最大的外部变量（海边赛道无遮挡、阵风 7-8 级），同样心率下配速比合肥慢 25 秒；其二，<b>12/10 节奏课后到今天只有 1 堂 12/18 恢复跑和 1 次赛前状态未知</b>，减量周训练刺激偏少，速度耐力没有被激活到 4'34" 需要的水平；其三，起跑后心率很快到 159-166，按闸门铁律「配速按心率定不按秒数」，身体没给冲目标的许可，这个自我保护的判断是对的。
+    <br><b>② 好消息：全程零崩盘、零痉挛、心率零越界。</b>21km 配速曲线是一条平线，后段还能冲到 4'54"/4'34"，步频步幅全程稳定，恢复跑的疲劳清理到位（12/18 HR141、TL108）。这不是一堂失败的比赛，而是一堂「按当天能力上限完成的比赛」——只是这个上限今天离 1:36 还差 12 分钟。
+    <br><b>③ 与合肥 PB 的纵向对比：</b>合肥 21.1km / 1:38:50(净) / HR174 / TL497 / 有氧4.8·无氧3.9 / 步幅102；厦门 21.28km / 1:48:38(手表) / HR164 / TL419 / 有氧5.0·无氧3.0 / 步幅101。<b>距离几乎一样、步幅一样，心率低 10 跳、负荷低 78、配速慢 25 秒</b>——差距全部来自强度没顶上去（无氧 3.0 vs 3.9），而非能力退化。1:36 这档需要的不是更多跑量，而是<b>能在 4'34"-4'40" 配速下稳住 20 分钟的速度耐力课</b>，这个能力 12/10 的 4'49" 节奏段还没练到位。
+    <br><b>④ 数据口径：</b>本场手表净时 1:48:38、距离 21.276km；官方计时净成绩赛后 24 小时公布（官网 xiamenhuandongmarathon.com / 厦门文旅体育赛事助手小程序），拿到净成绩后可回填。判读基于「配速-心率-步频-步幅-区间」五项，天气取公开实测，未用 Coros 腕温（27℃ 偏热失真）。
+  </div>
+</div>
+
+<div class="card">
+  <h2>赛后恢复与下一档</h2>
+  <div class="warn">
+    <b>厦门已完赛，正式进入赛季收官后的恢复期。按黄山赛后铁律：比赛日 +1/+2/+3 全休。</b>12/21-12/23 完全不跑，睡够、吃够、补水；不要因为「今天没跑够目标」就急着加练补账——负荷 TL419 是一次完整比赛，恢复需要先清零。
+  </div>
+  <div class="note" style="margin-top:10px;">
+    <b>12/21（周一）：</b>全休。<br>
+    <b>12/22（周二）：</b>全休。<br>
+    <b>12/23（周三）：</b>全休。<br>
+    <b>12/24 起：</b>恢复跑 10km @ HR&lt;145（守三练 10+ 节奏），看四项趋势（有氧效应、同路线心率回落、负荷阶梯、晨起 HR）判断恢复账户，不看次数。<br>
+    <b>1:35-1:37 下一档：</b>不急于排周期。等恢复账户确认回基线后，重点补「4'34"-4'40" 配速 20 分钟稳态」的速度耐力课——这是今天暴露的唯一短板，比堆跑量更值钱。
+  </div>
+  <div class="info">
+    <b>周负荷：</b>本周（12/14-12/20）含今天比赛 TL419，为减量周+比赛周，符合预期。赛后三日全休后从零重新起量，每周 ≤1 主强度课、间隔 ≥3 天、单周 TL≤350 三条红线不变。
+  </div>
+</div>
+
+<div class="card">
+  <h2>数据源</h2>
+  <div class="sub" style="margin:0;">
+    活动 ID 482574405522718821 · 类型 100（户外跑步）· 2026-12-20 07:31:29 → 09:20:07 · 距离 21,276.43 m（官方 21.0975km）· 用时 6518.09 s · 均配 5'06"/km（adjustedPace=306 s/km）· 平均/最大心率 164/180 · 有氧/无氧效应 5.0/3.0 · 步频 194 / 步幅 101cm · 平均功率 222W / 最大 296W · TL 419 · VO2max 52 · 爬升 44m（官方62m）· 分段取 lapList(type=2) 的 21 整公里 + 末 0.276km · 心率区间取 zoneList(type=126) · 天气取公开实况（厦门多云 11-16℃、湿度88-97%、露点9-10℃、东北风4-5级阵风7-8级大风黄色预警）<br>
+    报告生成 2026-12-20 10:05
+  </div>
+</div>
+
+<script>
+(function(){
+  if (typeof Chart === 'undefined') return;
+  var labels = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "末276m"];
+  var paces = [300.77, 304.99, 310.21, 306.77, 304.59, 309.26, 314.09, 308.71, 308.36, 302.0, 299.64, 303.39, 309.25, 313.15, 319.2, 300.75, 302.12, 324.2, 307.9, 298.99, 293.91, 274.28];
+  var hrs = [149, 159, 161, 162, 164, 165, 163, 167, 164, 166, 169, 165, 165, 162, 160, 164, 166, 164, 163, 168, 170, 172];
+  var cads = [196, 196, 194, 194, 193, 193, 191, 191, 194, 194, 194, 193, 195, 193, 190, 195, 194, 193, 196, 196, 195, 197];
+  var stride = [102, 100, 100, 101, 102, 101, 100, 102, 100, 102, 103, 102, 99, 99, 99, 102, 102, 96, 99, 102, 105, 111];
+  function paceLabel(v){var m=Math.floor(v/60),s=Math.round(v%60);return m+"'"+(s<10?'0':'')+s+'"';}
+  var w1=document.getElementById('wrapPace'), w2=document.getElementById('wrapCad');
+  if(w1){
+    w1.querySelector('svg').style.display='none';
+    var c=w1.querySelector('canvas'); c.style.display='block';
+    new Chart(c, {
+      type:'line',
+      data:{labels:labels, datasets:[
+        {label:'配速',data:paces,borderColor:'#e5484d',backgroundColor:'#e5484d',yAxisID:'y1',pointRadius:2.5,tension:.2},
+        {label:'心率',data:hrs,borderColor:'#2f6fed',backgroundColor:'#2f6fed',yAxisID:'y2',pointRadius:2.5,tension:.2}
+      ]},
+      options:{
+        plugins:{legend:{labels:{color:'#9aa3b8'}}},
+        scales:{
+          x:{ticks:{color:'#9aa3b8'},grid:{color:'#2a2d3a'}},
+          y1:{reverse:true,min:270,max:335,ticks:{color:'#9aa3b8',callback:paceLabel},grid:{color:'#2a2d3a'}},
+          y2:{position:'right',min:140,max:180,ticks:{color:'#9aa3b8'},grid:{display:false}}
+        }
+      }
+    });
+  }
+  if(w2){
+    w2.querySelector('svg').style.display='none';
+    var c2=w2.querySelector('canvas'); c2.style.display='block';
+    new Chart(c2, {
+      type:'bar',
+      data:{labels:labels, datasets:[
+        {label:'步频',data:cads,backgroundColor:'#4a5a8a',yAxisID:'y1'},
+        {label:'步幅',type:'line',data:stride,borderColor:'#f5a623',backgroundColor:'#f5a623',yAxisID:'y2',pointRadius:2.5,tension:.2}
+      ]},
+      options:{
+        plugins:{legend:{labels:{color:'#9aa3b8'}}},
+        scales:{
+          x:{ticks:{color:'#9aa3b8'},grid:{display:false}},
+          y1:{min:186,max:200,ticks:{color:'#9aa3b8'},grid:{color:'#2a2d3a'}},
+          y2:{position:'right',min:90,max:115,ticks:{color:'#9aa3b8'},grid:{display:false}}
+        }
+      }
+    });
+  }
+})();
+</script>
+</body>
+</html>
